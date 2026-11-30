@@ -11,8 +11,8 @@
     
     <div class="main">
         <ul>
-            <li><a href="/assets/shared/posthub-party-client.mrpack" download>The minecraft.posthub.party clientside modpack for modrinth!</a></li>
-            <li><a href="/assets/shared/COOLKIDS-resourcepack.zip" download>The minecraft.posthub.party clientside resource pack!</a></li>
+            <li><a href="/assets/shared/posthub-party-client.mrpack" download>The minecraft.posthub.party client-side modpack for modrinth!</a></li>
+            <li><a href="/assets/shared/COOLKIDS-resourcepack.zip" download>The minecraft.posthub.party client-side resource pack!</a></li>
         </ul>
         <p>fun fact: minecraft.posthub.party runs on AddictedAntler's own machine!</p>
         <p>while this is great for management and even better for costs, Antler's computer has a bad habit of randomly bluescreening thanks to his semi-ancient cpu. if you can't join, check here to see if it's just you!</p>
@@ -20,77 +20,40 @@
 
         <p><small>this part isn't done im going to bed lol</small></p>
 
-        <details>
-            <summary>
-                <span>
-                    <iconify-icon class="closed" icon="game-icons:white-book"></iconify-icon>
-                    <iconify-icon class="open" icon="game-icons:open-book"></iconify-icon>
-                    server-side modlist 
-                </span>
-                <label for="server libraries">
-                    <input type="checkbox" name="server libraries"></input>
-                    show libraries
-                </label>
-            </summary>
-            <ul class="modlist">
-                <li></li>
-            </ul>
-        </details>
-        <details>
-            <summary>
-                <span>
-                    <iconify-icon class="closed" icon="game-icons:white-book"></iconify-icon>
-                    <iconify-icon class="open" icon="game-icons:open-book"></iconify-icon>
-                    client-side modlist 
-                </span>
-                <label for="client libraries">
-                    <input type="checkbox" name="client libraries"></input>
-                    show libraries
-                </label>
-            </summary>
-            <ul class="modlist">
-
-                <li class="mod">
-                    <a href="https://modrinth.com/mod/xaeros-world-map" target="_blank" rel="noopener noreferrer">
-                        <img src="https://cdn.modrinth.com/data/NcUtCpym/354080f65407e49f486fcf9c4580e82c45ae63b8_96.webp"/>
-                        <div>
-                            <div class="mod-name">
-                                Xaero's World Map
-                            </div>
-                            <div class="mod-desc">
-                                Adds a full screen world map which shows you what you have explored in the world. Works great together with Xaero's Minimap.    
-                            </div>
-                        </div>
-                    </a>
-                </li>
-                <li class="mod-library">
-                    <a href="https://modrinth.com/mod/yacl" target="_blank" rel="noopener noreferrer">
-                        <img src="https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp"/>
-                        <div>
-                            <div class="mod-name">
-                                YetAnotherConfigLib (YACL)
-                            </div>
-                            <div class="mod-desc">
-                                A builder-based configuration library for Minecraft!
-                            </div>
-                        </div>
-                    </a>
-                </li>
-                <li class="mod">
-                    <a href="https://modrinth.com/mod/zoomify" target="_blank" rel="noopener noreferrer">
-                        <img src="https://cdn.modrinth.com/data/w7ThoJFB/e2de67a0bfb9e8aa2347982ab3ec5463f26cca31_96.webp"/>
-                        <div>
-                            <div class="mod-name">
-                                Zoomify (Zoom)
-                            </div>
-                            <div class="mod-desc">
-                                A zoom mod with infinite customizability.
-                            </div>
-                        </div>
-                    </a>
-                </li>
-            </ul>
-        </details>
+        <div class="dropdown-holder">
+            <details>
+                <summary>
+                    <span>
+                        <iconify-icon class="closed" icon="game-icons:white-book"></iconify-icon>
+                        <iconify-icon class="open" icon="game-icons:open-book"></iconify-icon>
+                        server-side modlist
+                        <span class="mod-count"></span>
+                    </span>
+                    <label for="server libraries">
+                        <input type="checkbox" name="server libraries"></input>
+                        show libraries
+                    </label>
+                </summary>
+                <ul class="modlist">
+                </ul>
+            </details>
+            <details>
+                <summary>
+                    <span>
+                        <iconify-icon class="closed" icon="game-icons:white-book"></iconify-icon>
+                        <iconify-icon class="open" icon="game-icons:open-book"></iconify-icon>
+                        client-side modlist
+                        <span class="mod-count"></span>
+                    </span>
+                    <label for="client libraries">
+                        <input type="checkbox" name="client libraries"></input>
+                        show libraries
+                    </label>
+                </summary>
+                <ul class="modlist">
+                </ul>
+            </details>
+        </div>
     </div>
     <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
     <script src="script.js"></script>

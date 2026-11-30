@@ -1,0 +1,162 @@
+[
+    {
+    "title": "Armor Poser",
+    "description": "Adds a GUI for armor stands in which you can configure it's pose and other properties",
+    "icon": "https://cdn.modrinth.com/data/PFwYNrHb/8a003f5e07dbb38c9df552f398cb771dc6216b79_96.webp",
+    "link": "https://modrinth.com/mod/armor-poser",
+    "library": false
+    },
+    {
+    "title": "Armor Stand Arms",
+    "description": "Armor stands get arms automatically when placed",
+    "icon": "https://cdn.modrinth.com/data/GWFnD2zx/cbe46ee6366c75e3ad928e78873f07e22edb41ef_96.webp",
+    "link": "https://modrinth.com/mod/armor-stand-arms",
+    "library": false
+    },
+    {
+    "title": "AudioPlayer",
+    "description": "Put your own audio files on music discs!",
+    "icon": "https://cdn.modrinth.com/data/SRlzjEBS/9525c545236accda2b3724df7bf8ffe9025112f0.png",
+    "link": "https://modrinth.com/mod/audioplayer",
+    "library": false,
+    "hasTutorial": true
+    },
+    {
+    "title": "Collective",
+    "description": "🎓 Collective is a shared library with common code for all of Serilum's mods.",
+    "icon": "https://cdn.modrinth.com/data/e0M1UDsY/f5e4fe9ac298e2c14591920d6bda937c566accd0_96.webp",
+    "link": "https://modrinth.com/mod/collective",
+    "library": true
+    },
+    {
+    "title": "Day Counter (Original)",
+    "description": "For Minecraft 1.16 - Latest! This datapack/mod add text on top of your hotbar that will count the day realtime.",
+    "icon": "https://cdn.modrinth.com/data/RWVRgj8Z/65f5d66460d6cb994a26dbf1f663ae8160a73669_96.webp",
+    "link": "https://modrinth.com/mod/daycounter",
+    "library": false
+    },
+    {
+    "title": "Dynamic Lights",
+    "description": "Adds dynamic lights for players, items, mobs, etc.",
+    "icon": "https://cdn.modrinth.com/data/AK1n0IqM/aaafa5ece7b21224016b4c345cd2bcd092b39718_96.webp",
+    "link": "https://modrinth.com/mod/dynamic-torches",
+    "library": false
+    },
+    {
+    "title": "Fabric API",
+    "description": "Lightweight and modular API providing common hooks and intercompatibility measures utilized by mods using the Fabric toolchain.",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "link": "https://modrinth.com/mod/fabric-api",
+    "library": true
+    },
+    {
+    "title": "Fabric Language Kotlin",
+    "description": "This is a mod that enables usage of the Kotlin programming language for Fabric mods.",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "link": "https://modrinth.com/mod/fabric-language-kotlin",
+    "library": true
+    },
+    {
+    "title": "FallingTree",
+    "description": "Break down your trees by only cutting one piece of it",
+    "icon": "https://cdn.modrinth.com/data/Fb4jn8m6/02610e2f41e1a4ea06b36ad5034be2b3d03b8f88_96.webp",
+    "link": "https://modrinth.com/mod/fallingtree",
+    "library": false,
+    "hasTutorial": true
+    },
+    {
+    "title": "Forge Config API Port",
+    "description": "NeoForge's & Forge's config systems provided to other modding ecosystems. Designed for a multiloader architecture.",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "link": "https://modrinth.com/mod/forge-config-api-port",
+    "library": true
+    },
+    {
+    "title": "I'm Fast",
+    "description": "A mod to remove minecraft moved too quickly! and moved wrongly (speed limits)",
+    "icon": "https://cdn.modrinth.com/data/PaUMOeP0/aa01c08190d68edf4c681e692901dbfba3259964.webp",
+    "link": "https://modrinth.com/mod/im-fast",
+    "library": false
+    },
+    {
+    "title": "Krypton",
+    "description": "A mod to optimize the Minecraft networking stack",
+    "icon": "https://cdn.modrinth.com/data/fQEb0iXm/3ea60899d060a9286e03b87bfa9e71d0cbe2dde7_96.webp",
+    "link": "https://modrinth.com/mod/krypton",
+    "library": false
+    },
+    {
+    "title": "Lithium",
+    "description": "No-compromises game logic optimization mod, useful for both single-player games and multi-player servers.",
+    "icon": "https://cdn.modrinth.com/data/gvQqBUqZ/bcc8686c13af0143adf4285d741256af824f70b7_96.webp",
+    "link": "https://modrinth.com/mod/lithium",
+    "library": false
+    },
+    {
+    "title": "MasterCutter",
+    "description": "The stonecutter is now more useful than ever with over 500 new recipes including woodcutting, enhanced base stonecutting, recycling and \"un-crafting\".",
+    "icon": "https://cdn.modrinth.com/data/DuUMFIfX/d8a4745d2baf7525dcea2c00dccdd557f3b26e70_96.webp",
+    "link": "https://modrinth.com/mod/mastercutter",
+    "library": false
+    },
+    {
+    "title": "No Creeper Grief",
+    "description": "Creepers will still damage entities around when they blast, but won't break blocks anymore.",
+    "icon": "https://cdn.modrinth.com/data/WCR1qfos/db44bb96291b9a64461bd22cf62bb78e0365cbbd.png",
+    "link": "https://modrinth.com/mod/kawamood-no-creeper-grief",
+    "library": false
+    },
+    {
+    "title": "Players Drop Heads",
+    "description": "Players drop their heads when killed!",
+    "icon": "https://cdn.modrinth.com/data/NU7qMnLN/277a635c0efbd77c1cb9e9048322d87aec3a5776_96.webp",
+    "link": "https://modrinth.com/mod/players-drop-heads",
+    "library": false
+    },
+    {
+    "title": "Simple Datapacks",
+    "description": "Simplifying the use of datapacks",
+    "icon": "https://cdn.modrinth.com/data/Re6xQ62Z/a977d9e8274278d93fe8488eeaec36464240a662.png",
+    "link": "https://modrinth.com/mod/simple-datapacks",
+    "library": false
+    },
+    {
+    "title": "Simple Voice Chat",
+    "description": "A working voice chat in Minecraft!",
+    "icon": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
+    "link": "https://modrinth.com/mod/simple-voice-chat",
+    "library": false,
+    "hasTutorial": true
+    },
+    {
+    "title": "Simple Voice Chat Enhanced Groups",
+    "description": "A server side Fabric mod providing useful features to Simple Voice Chat groups.",
+    "icon": "https://cdn.modrinth.com/data/1LE7mid6/226891eaa12906cef67bf671eb2204cb3e7a7b22.png",
+    "link": "https://modrinth.com/mod/enhanced-groups",
+    "library": false,
+    "hasTutorial": true
+    },
+    {
+    "title": "Sivage",
+    "description": "An easy way to generate server-sided images via dialog GUIs and map art.",
+    "icon": "https://cdn.modrinth.com/data/dMOPQTBa/7dd40b4b106db6228e6ec60a7839f4807c378c4c.png",
+    "link": "https://modrinth.com/mod/sivage",
+    "library": false,
+    "hasTutorial": true
+    },
+    {
+    "title": "VeinMiner",
+    "description": "Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something satisfying and fun! FTB Ultimine alternative",
+    "icon": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png",
+    "link": "https://modrinth.com/mod/veinminer",
+    "library": false,
+    "hasTutorial": true
+    },
+    {
+    "title": "Villager Names",
+    "description": "🧑‍🌾 Gives all villager entities a default or custom name to liven up the world.",
+    "icon": "https://cdn.modrinth.com/data/gqRXDo8B/44a24693e277ae99295054691d0acbbbf0d56774_96.webp",
+    "link": "https://modrinth.com/mod/villager-names-serilum",
+    "library": false
+    }
+]

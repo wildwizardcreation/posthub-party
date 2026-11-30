@@ -1,10 +1,12 @@
 * {
     box-sizing: border-box;
+    /* -webkit-font-smoothing: antialiased; */
 }
 
 
 html {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    scrollbar-gutter: stable both-edges;
 }
 
 .main {
@@ -30,6 +32,7 @@ li {
 
 iconify-icon {
     vertical-align: middle;
+    image-rendering: crisp-edges;
 }
 
 details {
@@ -53,16 +56,47 @@ details {
     }
 }
 
+.dropdown-holder {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 6px;
+}
+
 summary {
   display: flex;
   justify-content: space-between;
   align-items: center;
   cursor: pointer;
+    max-width: 400px;
+  padding: 0.5rem 0.75rem;
+  transition: color 0.15s ease, background-color 0.15s ease;
 }
 
-summary span {
-    vertical-align: middle;
+summary>span {
+  display: inline-block;
+  transition: transform 0.15s ease;
 }
+
+summary:hover {
+  background-color: #f2f2f2;
+    border: 1px solid #d9d9d9;
+}
+
+summary:hover>span {
+  transform: translateX(4px);
+}
+
+summary:hover iconify-icon.closed {
+  animation: bob 0.6s ease-in-out infinite alternate;
+}
+
+@keyframes bob {
+  from { transform: translateY(0); }
+  to { transform: translateY(-3px); }
+}
+
+
 
 summary label {
   display: inline-flex;
@@ -77,6 +111,7 @@ ul.modlist {
     padding: 0px;
 }
 
+/* originally from (find the stupid og website at some point)*/
 .modlist>li {
     margin: 10px;
 

@@ -1,0 +1,198 @@
+[
+    {
+    "title": "Armor Poser",
+    "description": "Adds a GUI for armor stands in which you can configure it's pose and other properties",
+    "icon": "https://cdn.modrinth.com/data/PFwYNrHb/8a003f5e07dbb38c9df552f398cb771dc6216b79_96.webp",
+    "link": "https://modrinth.com/mod/armor-poser",
+    "library": false,
+    "hasTutorial": true
+    },
+    {
+    "title": "AudioPlayer",
+    "description": "Put your own audio files on music discs!",
+    "icon": "https://cdn.modrinth.com/data/SRlzjEBS/9525c545236accda2b3724df7bf8ffe9025112f0.png",
+    "link": "https://modrinth.com/mod/audioplayer",
+    "library": false,
+    "hasTutorial": true
+    },
+    {
+    "title": "Boat Item View",
+    "description": "See your held items as you row your boat!",
+    "icon": "https://cdn.modrinth.com/data/BdKIyOLe/icon.png",
+    "link": "https://modrinth.com/mod/boat-item-view",
+    "library": false
+    },
+    {
+    "title": "Chat Heads",
+    "description": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "link": "https://modrinth.com/mod/chat-heads",
+    "library": false
+    },
+    {
+    "title": "Collective",
+    "description": "🎓 Collective is a shared library with common code for all of Serilum's mods.",
+    "icon": "https://cdn.modrinth.com/data/e0M1UDsY/f5e4fe9ac298e2c14591920d6bda937c566accd0_96.webp",
+    "link": "https://modrinth.com/mod/collective",
+    "library": true
+    },
+    {
+    "title": "Continuity",
+    "description": "A Minecraft mod that allows for efficient connected textures",
+    "icon": "https://cdn.modrinth.com/data/1IjD5062/icon.png",
+    "link": "https://modrinth.com/mod/continuity",
+    "library": false
+    },
+    {
+    "title": "[EMF] Entity Model Features",
+    "description": "EMF is an, OptiFine format, Custom Entity Model replacement mod available for Fabric and Forge.",
+    "icon": "https://cdn.modrinth.com/data/4I1XuqiY/6e5bbd0d06b1741bfdab6c0cfab6de8fdaf0064c_96.webp",
+    "link": "https://modrinth.com/mod/entity-model-features",
+    "library": false
+    },
+    {
+    "title": "[ETF] Entity Texture Features",
+    "description": "Emissive, Random & Custom texture support for entities in resourcepacks just like Optifine but for Fabric",
+    "icon": "https://cdn.modrinth.com/data/BVzZfTc1/af683d206d50b05258d865b0d6e4aa2f2cee12f2_96.webp",
+    "link": "https://modrinth.com/mod/entitytexturefeatures",
+    "library": false
+    },
+    {
+    "title": "Fabric API",
+    "description": "Lightweight and modular API providing common hooks and intercompatibility measures utilized by mods using the Fabric toolchain.",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "link": "https://modrinth.com/mod/fabric-api",
+    "library": true
+    },
+    {
+    "title": "Fabric Language Kotlin",
+    "description": "This is a mod that enables usage of the Kotlin programming language for Fabric mods.",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "link": "https://modrinth.com/mod/fabric-language-kotlin",
+    "library": true
+    },
+    {
+    "title": "Forge Config API Port",
+    "description": "NeoForge's & Forge's config systems provided to other modding ecosystems. Designed for a multiloader architecture.",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "link": "https://modrinth.com/mod/forge-config-api-port",
+    "library": true
+    },
+    {
+    "title": "Freecam",
+    "description": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "link": "https://modrinth.com/mod/freecam",
+    "library": false,
+    "hasTutorial": true
+    },
+    {
+    "title": "Iris Shaders",
+    "description": "A modern shader pack loader for Minecraft intended to be compatible with existing OptiFine shader packs",
+    "icon": "https://cdn.modrinth.com/data/YL57xq9U/18d0e7f076d3d6ed5bedd472b853909aac5da202_96.webp",
+    "link": "https://modrinth.com/mod/iris",
+    "library": false
+    },
+    {
+    "title": "Lithium",
+    "description": "No-compromises game logic optimization mod, useful for both single-player games and multi-player servers.",
+    "icon": "https://cdn.modrinth.com/data/gvQqBUqZ/bcc8686c13af0143adf4285d741256af824f70b7_96.webp",
+    "link": "https://modrinth.com/mod/lithium",
+    "library": false
+    },
+    {
+    "title": "Mod Menu",
+    "description": "Adds a mod menu to view the list of mods you have installed.",
+    "icon": "https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png",
+    "link": "https://modrinth.com/mod/modmenu",
+    "library": false
+    },
+    {
+    "title": "Reese's Sodium Options",
+    "description": "Alternative Options Menu for Sodium",
+    "icon": "https://cdn.modrinth.com/data/Bh37bMuy/icon.png",
+    "link": "https://modrinth.com/mod/reeses-sodium-options",
+    "library": false
+    },
+    {
+    "title": "Resourcify",
+    "description": "In-game resource pack, data pack and shader browser and updater.",
+    "icon": "https://cdn.modrinth.com/data/RLzHAoZe/a353989ea9f0f124ebe7cf3e67274c2d72751431_96.webp",
+    "link": "https://modrinth.com/mod/resourcify",
+    "library": false
+    },
+    {
+    "title": "Shulker Box Tooltip",
+    "description": "View the contents of shulker boxes from your inventory",
+    "icon": "https://cdn.modrinth.com/data/2M01OLQq/bb490716cf2590cf84100a495931c3d4743bce43_96.webp",
+    "link": "https://modrinth.com/mod/shulkerboxtooltip",
+    "library": false
+    },
+    {
+    "title": "Simple Voice Chat",
+    "description": "A working voice chat in Minecraft!",
+    "icon": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
+    "link": "https://modrinth.com/mod/simple-voice-chat",
+    "library": false,
+    "hasTutorial": true
+    },
+    {
+    "title": "Simple Voice Chat Enhanced Groups",
+    "description": "A server side Fabric mod providing useful features to Simple Voice Chat groups.",
+    "icon": "https://cdn.modrinth.com/data/1LE7mid6/226891eaa12906cef67bf671eb2204cb3e7a7b22.png",
+    "link": "https://modrinth.com/mod/enhanced-groups",
+    "library": false,
+    "hasTutorial": true
+    },
+    {
+    "title": "Sodium",
+    "description": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.",
+    "icon": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp",
+    "link": "https://modrinth.com/mod/sodium",
+    "library": false
+    },
+    {
+    "title": "Sodium Extra",
+    "description": "A Sodium addon that adds features that shouldn't be in Sodium.",
+    "icon": "https://cdn.modrinth.com/data/PtjYWJkn/0df4fb22a11e1dcb5e83cb0aadd275b571aca7a9_96.webp",
+    "link": "https://modrinth.com/mod/sodium-extra",
+    "library": false
+    },
+    {
+    "title": "Text Placeholder API",
+    "description": "Placeholder and Text manipulation library for your Minecraft mods.",
+    "icon": "https://cdn.modrinth.com/data/eXts2L7r/e9c9990896e6422bffc5f73d2c41b8f077348f83.png",
+    "link": "https://modrinth.com/mod/placeholder-api",
+    "library": true
+    },
+    {
+    "title": "Voice chat visualizer",
+    "description": "Client-side Simple Voice Chat overlay that shows who is speaking near you. Face, name and a live voice waveform. Fully draggable and deeply configurable.",
+    "icon": "https://cdn.modrinth.com/data/QmTO1f9t/e51b9b178800766af52ef0cb5e209b968fc1705e_96.webp",
+    "link": "https://modrinth.com/mod/voice-chat-visualizer",
+    "library": false
+    },
+    {
+    "title": "YetAnotherConfigLib (YACL)",
+    "description": "A builder-based configuration library for Minecraft!",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "link": "https://modrinth.com/mod/yacl",
+    "library": true
+    },
+    {
+    "title": "Zoomify (Zoom)",
+    "description": "A zoom mod with infinite customizability.",
+    "icon": "https://cdn.modrinth.com/data/w7ThoJFB/e2de67a0bfb9e8aa2347982ab3ec5463f26cca31_96.webp",
+    "link": "https://modrinth.com/mod/zoomify",
+    "library": false,
+    "hasTutorial": true
+    },
+    {
+    "title": "template",
+    "description": "template",
+    "icon": "template",
+    "link": "template",
+    "library": false,
+    "hasTutorial": false
+    }
+]
